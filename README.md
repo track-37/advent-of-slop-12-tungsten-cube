@@ -40,4 +40,4 @@ drawn on the same canvas as the animation, at native resolution.
 
 Model: Qwen 4 (via OpenCode). Agent: OpenCode, plan mode first, then four build rounds.
 Tokens (session `ses_d94ff29ebffezNHjUuROpttc0O`, as of the final push):
-1,292,535 in / 51,412 out / 65,713 reasoning / 7,367,626 cache-read.
+2,731,936 in / 54,633 out / 69,734 reasoning / 8,096,509 cache-read.
