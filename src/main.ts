@@ -154,7 +154,17 @@ function frame(): void {
     g.fillStyle = PAL.ink;
     g.fillRect(0, 0, 640, BAR_Y);
   }
-  const cap = CAPTIONS.find((c) => t >= c.t0 && t < c.t1);
+  let cap = CAPTIONS.find((c) => t >= c.t0 && t < c.t1);
+  if (cap === undefined) {
+    // hold the previous line briefly through short speech gaps
+    for (let i = CAPTIONS.length - 1; i >= 0; i--) {
+      const c = CAPTIONS[i];
+      if (c !== undefined && c.t1 <= t) {
+        if (t - c.t1 < 0.8) cap = c;
+        break;
+      }
+    }
+  }
   if (cap !== undefined && t < 215.9) {
     drawText(g, cap.text, Math.round((640 - textWidth(cap.text)) / 2), 326, PAL.white, PAL.ink);
   }
