@@ -36,6 +36,8 @@ export const PAL = {
   grayHi: '#b8b8c0',
   orange: '#d96b2f',
   orangeLo: '#a84f22',
+  jacket: '#26212e', // Nietzsche
+  coat: '#4a3a2a', // Schopenhauer
   white: '#f6f2e8',
   gold: '#e8c11c',
   goldLo: '#b09012',
